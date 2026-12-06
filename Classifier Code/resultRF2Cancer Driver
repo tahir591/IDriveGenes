@@ -1,0 +1,8 @@
+True Negative,False Positive,False Negative,True Positive,Accuracy
+352,150,0,0,70.12
+216,45,6,234,89.82
+0,0,8,493,98.4
+0,0,5,496,99.0
+0,0,4,497,99.2
+The Final 3567CV Score,,,,91.31
+568,195,23,1720,91.308

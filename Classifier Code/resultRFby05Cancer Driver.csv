@@ -1,0 +1,17 @@
+Self-Consistency
+True Negative,False Positive,False Negative,True Positive,Accuracy
+|[59, 17, 1, 173, 92.8]|
+True Negative,False Positive,False Negative,True Positive,Accuracy
+69,84,2,347,82.87
+68,85,2,347,82.67
+72,81,6,343,82.67
+70,82,5,343,82.6
+64,88,6,342,81.2
+The Final 10CV Score,,,,82.4
+343,420,21,1722,82.40200000000002
+|
+independent testing|
+training data set confusion matrix
+True Negative =,279,False Positive =,244,False Negative =,6,True Positive =,1225,Accuracy =,85.75
+testing  data set confusion matrix
+True Negative =,210,False Positive =,30,False Negative =,2,True Positive =,510,Accuracy =,95.74

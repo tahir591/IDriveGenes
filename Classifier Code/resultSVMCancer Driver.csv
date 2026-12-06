@@ -1,0 +1,16 @@
+Self-Consistency
+True Negative,False Positive,False Negative,True Positive,Accuracy
+|[295, 468, 303, 1440, 69.23]|
+True Negative,False Positive,False Negative,True Positive,Accuracy
+33,44,26,149,72.22
+29,48,37,138,66.27
+28,49,27,148,69.84
+28,48,32,142,68.0
+27,49,35,139,66.4
+30,46,36,138,67.2
+29,47,32,142,68.4
+35,41,32,142,70.8
+26,50,22,152,71.2
+30,46,24,150,72.0
+The Final 10CV Score,,,,69.23
+295,468,303,1440,69.233

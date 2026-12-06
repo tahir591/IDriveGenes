@@ -1,0 +1,17 @@
+Self-Consistency
+True Negative,False Positive,False Negative,True Positive,Accuracy
+|[30, 46, 24, 150, 72.0]|
+True Negative,False Positive,False Negative,True Positive,Accuracy
+62,91,63,286,69.32
+56,97,59,290,68.92
+57,96,71,278,66.73
+64,88,64,284,69.6
+56,96,46,302,71.6
+The Final 5CV Score,,,,69.23
+295,468,303,1440,69.23400000000001
+|
+independent testing|
+training data set confusion matrix
+True Negative =,195,False Positive =,331,False Negative =,234,True Positive =,994,Accuracy =,67.79
+testing  data set confusion matrix
+True Negative =,81,False Positive =,156,False Negative =,110,True Positive =,405,Accuracy =,64.63

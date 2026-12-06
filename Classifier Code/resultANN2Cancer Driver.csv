@@ -1,0 +1,8 @@
+True Negative,False Positive,False Negative,True Positive,Accuracy
+334,168,0,0,66.53
+197,64,10,230,85.23
+0,0,16,485,96.81
+0,0,17,484,96.61
+0,0,14,487,97.21
+The Final 13897CV Score,,,,88.48
+531,232,57,1686,88.478

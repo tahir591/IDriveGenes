@@ -15,14 +15,16 @@ Sequences are human RefSeq mRNA transcripts (`NM_…` accessions) in FASTA forma
 
 ## Feature extraction
 
-The notebook `FeaturesVector/FVs.ipynb` converts each sequence (alphabet `A, C, G, T`) into a **522-dimensional feature vector**. It combines:
+Each sequence (alphabet `A, C, G, T`) is converted into a numeric feature vector. The features combine:
 
 - **Frequency vectors** for mono-, di- and tri-nucleotides (4 + 16 + 64 k-mers)
 - **Accumulative Absolute Position Incidence Vectors (AAPIV)** for 1-, 2- and 3-mers
 - **Position Relative Incidence Matrices (PRIM)** for 1-, 2- and 3-mers
 - **Statistical moments** of the 2D sequence matrix and the PRIM matrices: raw, central and Hahn moments
 
-The output is `FVs.csv`, with 2,506 rows. Each row holds 522 features followed by the class label.
+The provided `FVs.csv` has 2,506 rows, each holding **522 features** followed by the class label.
+
+The notebook `FeaturesVector/FVs.ipynb` reads `postive.txt` (label `1`) and `negative.txt` (label `0`) and writes a labelled `FVs.csv` to its own folder. Note that this version of the notebook produces **450 features** per sequence, not 522, so it does not exactly reproduce the provided `FVs.csv`. The 522-feature version of the code is not included in this repository. `cancer_driver_genes.py` expects 522 features (`inputSize=522`).
 
 ## Classification
 
@@ -79,7 +81,7 @@ pip install numpy scikit-learn matplotlib jupyter
 
 ## Usage
 
-1. **Feature extraction** (optional, because `FVs.csv` is already provided): run `FeaturesVector/FVs.ipynb` to generate feature vectors from the sequence files.
+1. **Feature extraction** (optional, because `FVs.csv` is already provided): run `FeaturesVector/FVs.ipynb` from the `FeaturesVector/` folder. It reads `postive.txt` and `negative.txt` and writes `FeaturesVector/FVs.csv`. See the note under *Feature extraction* about the feature count.
 2. **Classification**:
    ```bash
    cd "Classifier Code"

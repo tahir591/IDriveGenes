@@ -1,8 +1,8 @@
-# IDriverGene
+# IDriveGenes
 
-**IDriverGene: Cancer Driver Gene Prediction Using Machine Learning**
+**IDriveGenes: Cancer Driver Genes Prediction Using Machine Learning**
 
-IDriverGene classifies human genes as **cancer driver genes** or **non-driver genes** from their mRNA nucleotide sequences. Each sequence is turned into a fixed-length numeric feature vector based on its composition, the positions of its nucleotides, and statistical moments. Three classifiers are trained and compared on these vectors: Random Forest (RF), Support Vector Machine (SVM) and Artificial Neural Network (ANN).
+IDriveGenes classifies human genes as **cancer driver genes** or **non-driver genes** from their mRNA nucleotide sequences. Each sequence is turned into a fixed-length numeric feature vector based on its composition, the positions of its nucleotides, and statistical moments. Three classifiers are trained and compared on these vectors: Random Forest (RF), Support Vector Machine (SVM) and Artificial Neural Network (ANN).
 
 ## Publication
 

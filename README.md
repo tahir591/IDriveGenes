@@ -4,6 +4,14 @@
 
 IDriverGene classifies human genes as **cancer driver genes** or **non-driver genes** from their mRNA nucleotide sequences. Each sequence is turned into a fixed-length numeric feature vector based on its composition, the positions of its nucleotides, and statistical moments. Three classifiers are trained and compared on these vectors: Random Forest (RF), Support Vector Machine (SVM) and Artificial Neural Network (ANN).
 
+## Publication
+
+This repository contains the code and datasets for our paper published in **IEEE Access**:
+
+> Y. Ali, M. Sardaraz, M. Tahir, H. Elmannai, M. Hamdi and A. Ksibi, "IDriveGenes: Cancer Driver Genes Prediction Using Machine Learning," *IEEE Access*, vol. 11, pp. 28439–28453, 2023, doi: [10.1109/ACCESS.2023.3259907](https://doi.org/10.1109/ACCESS.2023.3259907).
+
+Paper: https://ieeexplore.ieee.org/document/10077377
+
 ## Dataset
 
 | Class | Source file | Sequences | Label in `FVs.csv` |
@@ -88,3 +96,20 @@ pip install numpy scikit-learn matplotlib jupyter
    python cancer_driver_genes.py
    ```
    The script reads `./FVs.csv` and writes the `result*.csv` files to the current directory.
+
+## Citation
+
+If you use this code or these datasets, please cite:
+
+```bibtex
+@article{ali2023idrivegenes,
+  author  = {Ali, Y. and Sardaraz, M. and Tahir, M. and Elmannai, H. and Hamdi, M. and Ksibi, A.},
+  title   = {IDriveGenes: Cancer Driver Genes Prediction Using Machine Learning},
+  journal = {IEEE Access},
+  volume  = {11},
+  pages   = {28439--28453},
+  year    = {2023},
+  doi     = {10.1109/ACCESS.2023.3259907},
+  keywords = {Cancer; Proteins; Bioinformatics; Genomics; Feature extraction; DNA; Tumors; Machine learning; Accuracy; cancer; driver genes; machine learning; NGS}
+}
+```

@@ -113,3 +113,7 @@ If you use this code or these datasets, please cite:
   keywords = {Cancer; Proteins; Bioinformatics; Genomics; Feature extraction; DNA; Tumors; Machine learning; Accuracy; cancer; driver genes; machine learning; NGS}
 }
 ```
+
+## License
+
+This project is released under the [MIT License](LICENSE). If you use the code or datasets in academic work, please cite the paper above.
